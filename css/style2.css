@@ -1,0 +1,88 @@
+/* Reset default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Apply box-sizing border-box to all elements */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  
+  /* Add a background color to the body */
+  body {
+    background-color: #f1f1f1;
+  }
+  
+  /* Center the header navigation */
+  header nav {
+    text-align: center;
+    background-color: #333;
+    padding: 10px;
+  }
+  
+  /* Style the navigation link */
+  header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 10px;
+  }
+  
+  /* Style the container */
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  /* Style the team member section */
+  .container h1 {
+    margin-bottom: 20px;
+  }
+  
+  .container .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .container .col-3 {
+    width: 30%;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+  }
+  
+  .container .col-3 img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+  }
+  
+  .container .col-3 h2 {
+    margin-top: 10px;
+    font-size: 18px;
+  }
+  
+  .container .col-3 p {
+    margin-top: 5px;
+    font-size: 14px;
+  }
+  
+  /* Style the footer */
+  .footer {
+    background-color: #333;
+    padding: 20px;
+    color: #fff;
+  }
+  
+  .footer span {
+    font-size: 20px;
+    font-weight: bold;
+  }
+  

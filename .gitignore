@@ -1,0 +1,21 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Archives
+*.zip
+
+# Uploaded product photos — keep sample folders 1, 23, 24 only
+admin/productimages/*
+!admin/productimages/index.php
+!admin/productimages/1/
+!admin/productimages/23/
+!admin/productimages/24/
+
+# Large source PSDs
+assets/*.psd
