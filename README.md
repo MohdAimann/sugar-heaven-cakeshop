@@ -75,7 +75,3 @@ No public REST API — all interactions are server-rendered PHP pages. Key inter
 | `index.php?action=add&id={productId}` | Add item to session cart |
 | `check_availability.php` | Email availability check (AJAX) |
 | `admin/get_subcat.php` | Fetch sub-categories by brand (AJAX) |
-
-## Screenshots
-
-*(tambah screenshot storefront & admin dashboard di sini)*
